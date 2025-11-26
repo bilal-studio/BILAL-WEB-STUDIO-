@@ -1,0 +1,148 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  color: #203040;
+  background: #f2f6fa;
+}
+
+header {
+  background: #222f44;
+  color: #fff;
+  padding: 0.5rem 0;
+}
+header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 1rem;
+}
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 2px;
+}
+header nav a {
+  color: #fff;
+  margin-left: 2rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+header nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background: linear-gradient(90deg, #254080 60%, #28e0c6 100%);
+  color: #fff;
+  text-align: center;
+  padding: 4rem 1rem 3rem;
+}
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.hero .cta {
+  display: inline-block;
+  background: #28e0c6;
+  color: #153060;
+  padding: 0.75rem 2rem;
+  margin-top: 2rem;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 2px 10px #1112;
+  transition: background .2s;
+}
+.hero .cta:hover {
+  background: #20c9b1;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 1rem;
+}
+
+section {
+  padding: 3rem 0;
+}
+
+.services .service-grid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 2rem;
+}
+.service {
+  flex: 1 1 250px;
+  background: #fff;
+  padding: 2rem 1rem;
+  border-radius: 12px;
+  box-shadow: 0 1px 8px #20304022;
+  margin-bottom: 1rem;
+  min-width: 250px;
+}
+@media (max-width: 800px) {
+  .header .container, .services .service-grid {
+    flex-direction: column;
+  }
+}
+
+.about {
+  background: #e7f4ff;
+  border-radius: 16px;
+  margin-top: 2rem;
+  color: #183050;
+}
+
+.contact .contact-info {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+.contact .contact-info a {
+  color: #254080;
+  text-decoration: underline;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  max-width: 400px;
+  margin: 2rem auto 0;
+}
+.contact input, .contact textarea {
+  padding: 0.75rem;
+  border: 1px solid #c8d9f0;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.contact button {
+  background: #254080;
+  color: #fff;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 7px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.contact button:hover {
+  background: #1b2a5e;
+}
+
+footer {
+  background: #18233c;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 1rem;
+}
+footer a {
+  color: #fff;
+  text-decoration: underline;
+}
